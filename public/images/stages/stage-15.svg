@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none">
+  <defs>
+    <linearGradient id="sky15" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="150" fill="url(#sky15)"/>
+  <!-- Bright sun -->
+  <circle cx="160" cy="30" r="20" fill="#FCD34D" opacity="0.9"/>
+  <!-- Sun rays -->
+  <line x1="160" y1="5" x2="160" y2="0" stroke="#FCD34D" stroke-width="2" opacity="0.7"/>
+  <line x1="178" y1="12" x2="182" y2="8" stroke="#FCD34D" stroke-width="2" opacity="0.7"/>
+  <line x1="185" y1="30" x2="190" y2="30" stroke="#FCD34D" stroke-width="2" opacity="0.7"/>
+  <line x1="178" y1="48" x2="182" y2="52" stroke="#FCD34D" stroke-width="2" opacity="0.7"/>
+  <line x1="142" y1="12" x2="138" y2="8" stroke="#FCD34D" stroke-width="2" opacity="0.7"/>
+  <line x1="135" y1="30" x2="130" y2="30" stroke="#FCD34D" stroke-width="2" opacity="0.7"/>
+  <!-- Hills -->
+  <ellipse cx="60" cy="160" rx="80" ry="50" fill="#86EFAC" opacity="0.8"/>
+  <ellipse cx="160" cy="165" rx="70" ry="45" fill="#4ADE80" opacity="0.7"/>
+  <!-- School building -->
+  <rect x="70" y="90" width="60" height="45" fill="#E2E8F0" opacity="0.8"/>
+  <rect x="90" y="105" width="20" height="30" fill="#94A3B8" opacity="0.6"/>
+  <polygon points="70,90 100,65 130,90" fill="#CBD5E1"/>
+  <!-- Windows -->
+  <rect x="75" y="98" width="12" height="10" fill="#7DD3FC" opacity="0.7"/>
+  <rect x="113" y="98" width="12" height="10" fill="#7DD3FC" opacity="0.7"/>
+  <!-- Text label -->
+  <text x="100" y="14" font-family="sans-serif" font-size="9" fill="#92400E" text-anchor="middle" opacity="0.8">10代</text>
+</svg>

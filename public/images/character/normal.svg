@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 100" fill="none">
+  <!-- Body -->
+  <ellipse cx="40" cy="75" rx="22" ry="18" fill="#6366F1"/>
+  <!-- Head -->
+  <circle cx="40" cy="38" r="24" fill="#FCD34D"/>
+  <!-- Eyes -->
+  <circle cx="32" cy="35" r="4" fill="#1F2937"/>
+  <circle cx="48" cy="35" r="4" fill="#1F2937"/>
+  <!-- Pupils shine -->
+  <circle cx="33.5" cy="33.5" r="1.5" fill="white"/>
+  <circle cx="49.5" cy="33.5" r="1.5" fill="white"/>
+  <!-- Smile -->
+  <path d="M31 45 Q40 54 49 45" stroke="#1F2937" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Cheeks -->
+  <circle cx="26" cy="42" r="5" fill="#FCA5A5" opacity="0.6"/>
+  <circle cx="54" cy="42" r="5" fill="#FCA5A5" opacity="0.6"/>
+  <!-- Arms -->
+  <ellipse cx="17" cy="70" rx="7" ry="4" fill="#6366F1" transform="rotate(-20 17 70)"/>
+  <ellipse cx="63" cy="70" rx="7" ry="4" fill="#6366F1" transform="rotate(20 63 70)"/>
+</svg>
